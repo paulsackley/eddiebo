@@ -1,0 +1,28 @@
+# (text to remove or replace, replacement) applied to Tom's notes before publishing.
+# Only buying / selling / trading / price remarks are removed; everything else is Tom's text as written.
+TRIMS = [
+ ("My copy is only a VG with water damage so if anyone reading this has a better copy to sell me, please get in touch.", ""),
+ ("This has always been a really tough record to pick up but lately there has been lots on the market, my advice is to grab a copy while you can.", ""),
+ ("If you are a Bo fan and curious about his Apollo recordings I seriously urge you to experiment and just buy them.", ""),
+ ("They are regularly in and out of Ebay or Craig Moerers record lists.", ""),
+ ("I have a Mint- spare copy of this very rare record if anyone has any Bo trades.", ""),
+ ("Crazily you can pick up a copy of this masterpiece for around £10!!!!", ""),
+ ("I need this 45 if anyone has a spare or one to sell.", ""),
+ (", his first release for the label \"Te Na Na Na Ney\" has so far eluded me but hopefully it wont be too much longer unti I lay my grubby paws on a copy.", "."),
+ ("I have a near mint spare copy of this 45 if anyone needs a copy.", ""),
+ ("If anyone has a copy to sell - email me.", ""),
+ (" is one of the easiest on the label to find and shouldn't cost you much more than £20.", " is one of the easiest on the label to find."),
+ (" and costs around $20, it contains", ", it contains"),
+ (" and originals of these now fetch over $3000.", "."),
+ (" and a record that commands a fair price (£200-£250) although they do very occassionally turn up for much less that price if you are lucky.", "."),
+ ("The easy one of the three to find, it wont cost you much more than $40 in mint.", "The easy one of the three to find."),
+ ("Buy it!!!!", ""),
+ (", the PYE issue is very obscure but cheap when it does turn up, I got my copy for under £5.", "."),
+ ("This PYE UK issue is very obscure but cheap when it does turn up, I got my copy for under £5.", ""),
+ ("I need a copy of this record, so anyone reading with a spare - please get in touch.", ""),
+ (" so I would strongly recommend buying one when you see it.", "."),
+ (", $30 max will get you a mint copy.", "."),
+ (", a very easy record to pick up that wont cost you more than $20 so well worth picking up.", "."),
+ (", most of the RIC releases are easy to pick up cheapies.", "."),
+ ("Pat if you are reading this get in touch baby!", ""),
+]

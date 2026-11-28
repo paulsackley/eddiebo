@@ -8,9 +8,9 @@ Paul Sackley built the original site working with Eddie, and is updating it with
 
 This public repository holds the site's **pages, styles, scripts and build tools**. The text on the pages is the text of the public website.
 
-**Included with permission:** the banner photo (Chris Ryan) and the home page photo (provided by Veronica Randolph), plus the site icons and link-sharing image made from it.
+**Included, with permission:** the site's photographs (banner by Chris Ryan; home page photo provided by Veronica Randolph; biography and gallery photos), album covers, the collage, Tom Lawrie's discography notes and record-label scans (*Soul Generation*, used with his permission), and the recordings played on the home page.
 
-**Not included:** the recordings, other photographs, album covers, record-label scans, press clippings and other media. Those belong to their photographers, broadcasters, record labels and publishers, and are used on eddiebo.com with permission. They are deliberately left out of this repository (see `.gitignore`) and are kept separately by the site's maintainers. A copy of this repository on its own will therefore show missing images and audio players without sound.
+**Not included:** the WFMU interview recordings and their transcripts (awaiting permission from WFMU), press clippings and full copies of articles (the site links to the originals instead), and photos in the folder that the site doesn't use. These are listed in `.gitignore` and kept separately by the site's maintainers, so the WFMU players and transcript links won't work in a copy of this repository.
 
 Please don't reuse the site's text, images or recordings elsewhere without permission. Questions about Eddie Bo's music and licensing: see the Licensing and Publishing contact on the site.
 
@@ -49,11 +49,11 @@ Opening the HTML files directly (double-clicking them) works too, but some brows
 | `css/style.css` | The one stylesheet used by every page |
 | `js/menu.js` | The phone "☰ Menu" button |
 | `js/gallery.js`, `css/gallery.css` | Used only by the old photo galleries |
-| `audio/` *(not in this repository)* | MP3s played on the home page, plus a few unused recordings kept for later |
-| `images/` *(only the design graphics, banner, home page photo and icons are in this repository)* | Photos, album covers, `labels/` (record label scans), `icons/` (browser/phone icons), `og_eddie_bo.jpg` (link-sharing preview) |
-| `docs/` *(not in this repository)* | PDFs. Only `condolences.pdf` is linked from the site; the others are press clippings kept for reference |
+| `audio/` *(WFMU recordings not in this repository)* | MP3s played on the home page, plus a few unused recordings kept for later |
+| `images/` *(press and unused photos not in this repository)* | Photos, album covers, `labels/` (record label scans), `icons/` (browser/phone icons), `og_eddie_bo.jpg` (link-sharing preview) |
+| `docs/` *(only `condolences.pdf` is in this repository)* | PDFs. Only `condolences.pdf` is linked from the site; the others are press clippings kept for reference |
 | `newyorktimes_1993-04-08.htm`, `timespicayune_2006-04-29.html` *(not in this repository)* | Full copies of two articles, kept for reference only (**don't upload** — the site links to the originals instead) |
-| `_tools/` | Scripts used to build parts of the site (**don't upload**). The source data they read (Tom Lawrie's full notes, raw transcripts) is kept out of this repository. See `_tools/README.md` |
+| `_tools/` | Scripts used to build parts of the site (**don't upload**). The raw interview transcripts they read are kept out of this repository. See `_tools/README.md` |
 
 ---
 

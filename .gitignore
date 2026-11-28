@@ -14,35 +14,381 @@ Thumbs.db
 *.tmp
 *.tmp.*
 
-# ---- Third-party copyrighted material: kept in the local folder (and on the
-# ---- live site where used), but never in the public repository.
-# Recordings (radio broadcasts, live sets, commercial records)
-audio/
-# Press clippings, newsletters, letters and flyers
-docs/
+# ---- Material kept OUT of the public repository (stays in the local folder).
+# Everything else in the site has been cleared for use.
+
+# WFMU interview recordings and transcripts (awaiting WFMU permission)
+audio/*wfmu*
+transcript_wfmu_part*.html
+_tools/transcripts/
+
+# Old audio-player plugin files (not used)
+audio/*.php
+audio/*.js
+audio/logo.gif
+audio/map.gif
+
+# Press clippings and full copies of articles (the site links to the originals)
+docs/*
+!docs/condolences.pdf
 newyorktimes_1993-04-08.htm
 timespicayune_2006-04-29.html
-# Photographs, album covers and record-label scans (photographers' and labels' copyright)
-images/*
-!images/arrow.gif
-!images/bg.jpg
-!images/drop_shadow.gif
-!images/menu_hover_bg.gif
-# Allowed: banner photo (Chris Ryan, used with permission), home page photo
-# (provided by Veronica Randolph) and the icons / sharing image made from it
-!images/header.png
-!images/og_eddie_bo.jpg
-!images/icons/
-!images/photos/
-images/photos/*
-!images/photos/eddie_at_chelseas.jpg
+
+# Images in the folder that the site does not use (press and wire photos, drafts, duplicates)
 eddie bo unknown.jpg
-# Raw source material behind the build scripts (Soul Generation archive text,
-# Tom Lawrie's full notes, raw transcripts with song lyrics)
-_tools/disc/
-_tools/sg.json
-_tools/trims.py
-_tools/transcripts/
-# WFMU interview transcripts: on the website, but held out of the public
-# repository until WFMU gives permission
-transcript_wfmu_part*.html
+images/BO's better place.jpg
+images/BattisteBo.jpg
+images/Copy (2) of bg.jpg
+images/Copy of bg.jpg
+images/Eddie Bo New Orleans May1994_01- salva1745.jpg
+images/Eddie Bo New Orleans May1994_02 - salva1745.jpg
+images/Eddie Bo New Orleans May1994_03 - salva1745.jpg
+images/Eddie Bo and the Wild Magnolias Josh Mendelsohn.jpg
+images/_slideshow/May 2 Jazz Fest Friday at the Nursing Homes 002.jpg
+images/_slideshow/May 2 Jazz Fest Friday at the Nursing Homes 003.jpg
+images/_slideshow/May 2 Jazz Fest Friday at the Nursing Homes 006.jpg
+images/_slideshow/May 2 Jazz Fest Friday at the Nursing Homes 007.jpg
+images/_slideshow/May 2 Jazz Fest Friday at the Nursing Homes 010.jpg
+images/_slideshow/May 2 Jazz Fest Friday at the Nursing Homes 011.jpg
+images/_slideshow/american_routes_balcony.jpg
+images/_slideshow/australia_01.jpg
+images/_slideshow/australia_02.jpg
+images/_slideshow/bio_01.jpg
+images/_slideshow/bio_02.jpg
+images/_slideshow/corner_banner_lg.jpg
+images/_slideshow/cover_01.jpg
+images/_slideshow/cover_02.jpg
+images/_slideshow/eddie-usa-today_lg.jpg
+images/_slideshow/eddie_022600.jpg
+images/_slideshow/eddie_030400.jpg
+images/_slideshow/eddie_at_chelseas.jpg
+images/_slideshow/eddie_bo_and_band_at_st_margaret's_2008-05-02.jpg
+images/_slideshow/eddie_with_ann_rabson.jpg
+images/_slideshow/eddie_with_his _daughter_from facebook.jpg
+images/_slideshow/eddiebenefit.jpg
+images/_slideshow/eddies_corner01.jpg
+images/_slideshow/eddies_corner02.jpg
+images/_slideshow/eddies_corner03.jpg
+images/_slideshow/finger_to_forehead.jpg
+images/_slideshow/fingers.jpg
+images/_slideshow/flyer_01.jpg
+images/_slideshow/flyer_02.jpg
+images/_slideshow/flyer_03.jpg
+images/_slideshow/flyer_04.jpg
+images/_slideshow/flyer_05.jpg
+images/_slideshow/flyer_06.png
+images/_slideshow/jazz_ascona_01_with_lillian_boutte.jpg
+images/_slideshow/jazz_ascona_02.jpg
+images/_slideshow/jazz_ascona_03.jpg
+images/_slideshow/jazz_ascona_05.jpg
+images/_slideshow/jazz_ascona_06.jpg
+images/_slideshow/jazz_ascona_07.jpg
+images/_slideshow/jazz_ascona_09.jpg
+images/_slideshow/jazz_ascona_12.jpg
+images/_slideshow/jazz_ascona_13.jpg
+images/_slideshow/jazz_ascona_14.jpg
+images/_slideshow/jazz_ascona_15_dancing.jpg
+images/_slideshow/jazz_ascona_16.jpg
+images/_slideshow/jazzfest_01.jpg
+images/_slideshow/jazzfest_1998_00.jpg
+images/_slideshow/jazzfest_1998_01.jpg
+images/_slideshow/jazzfest_1998_02.jpg
+images/_slideshow/jazzfest_1998_03.jpg
+images/_slideshow/jazzfest_1998_04.jpg
+images/_slideshow/jazzfest_1999_1.jpg
+images/_slideshow/jazzfest_1999_2.jpg
+images/_slideshow/jazzfest_1999_3.jpg
+images/_slideshow/jazzfest_1999_4.jpg
+images/_slideshow/jazzfest_1999_5.jpg
+images/_slideshow/jazzfest_2002_01.jpg
+images/_slideshow/jazzfest_2002_02.jpg
+images/_slideshow/jazzfest_2002_03.jpg
+images/_slideshow/jazzfest_2002_04.jpg
+images/_slideshow/jazzfest_2002_05.jpg
+images/_slideshow/jazzfest_2002_06.jpg
+images/_slideshow/jazzfest_2002_07.jpg
+images/_slideshow/jazzfest_2007.jpg
+images/_slideshow/jazzfest_2007_from_npr.jpg
+images/_slideshow/jazzfest_2008_01.jpg
+images/_slideshow/jazzfest_2008_fais_do_do.jpg
+images/_slideshow/king_biscuit_2004.jpg
+images/_slideshow/masahiro_sumori_CYB_2004-05-01.jpg
+images/_slideshow/masahiro_sumori_jazzfest_1997_01.jpg
+images/_slideshow/masahiro_sumori_jazzfest_1997_02.jpg
+images/_slideshow/masahiro_sumori_jazzfest_2001-05-01.jpg
+images/_slideshow/masahiro_sumori_snooks_2006-05-05.jpg
+images/_slideshow/masahiro_sumori_stomp_2008.jpg
+images/_slideshow/offBeat-cover-eddie-bo.jpg
+images/_slideshow/piano_night_01_with_dr_john.jpg
+images/_slideshow/piano_night_02.jpg
+images/_slideshow/piano_night_2002_161.jpg
+images/_slideshow/piano_night_2002_162.jpg
+images/_slideshow/piano_night_2002_164.jpg
+images/_slideshow/piano_night_2002_167.jpg
+images/_slideshow/piano_night_2002_172.jpg
+images/_slideshow/piano_night_2002_174.jpg
+images/_slideshow/piano_night_2002_176.jpg
+images/_slideshow/piano_night_2002_178.jpg
+images/_slideshow/piano_night_2002_182.jpg
+images/_slideshow/piano_night_2002_184.jpg
+images/_slideshow/piano_night_2002_186.jpg
+images/_slideshow/piano_night_2002_187.jpg
+images/_slideshow/piano_night_2002_188.jpg
+images/_slideshow/piano_night_2002_196.jpg
+images/_slideshow/piano_night_2002_200.jpg
+images/_slideshow/piano_night_2002_201.jpg
+images/_slideshow/piano_night_2002_204.jpg
+images/_slideshow/piano_night_2002_207.jpg
+images/_slideshow/piano_night_2002_208.jpg
+images/_slideshow/piano_night_2002_209.jpg
+images/_slideshow/piano_night_2002_210.jpg
+images/_slideshow/piano_night_2002_211.jpg
+images/_slideshow/switzerland_1998_03.jpg
+images/_slideshow/switzerland_1998_04.jpg
+images/_slideshow/tips.jpg
+images/_slideshow/torsten_stahlberg.zip
+images/_slideshow/unknown_01.jpg
+images/_slideshow/unknown_02.jpg
+images/_slideshow/unknown_12.jpg
+images/_slideshow/with_art_neville.jpg
+images/_slideshow/with_dr_bekken.jpg
+images/_slideshow/with_dr_john.jpg
+images/_slideshow/with_dr_john_01.jpg
+images/_slideshow/with_ernie_k-doe.jpg
+images/_slideshow/with_herb_hardesty.jpg
+images/_slideshow/with_irma_thomas.jpg
+images/_slideshow/with_john_blancher.jpg
+images/_slideshow/with_oliver_morgan.jpg
+images/_slideshow/with_roy_head.jpg
+images/_slideshow/with_smokey_johnson.jpg
+images/banner_email.png
+images/bo_190.jpg
+images/bo_2006_nytimes.jpg
+images/close.gif
+images/content_bg .jpg
+images/content_bg_no_left.jpg
+images/content_piano_night_2008_artists_eddie_bo.jpg
+images/covers/Eddie_Bo_2004.jpg
+images/covers/nine_yards_of_funk.jpg
+images/covers/saints.jpg
+images/covers/saints_sm.jpg
+images/covers/solo.jpg
+images/covers/we_come_to_party.jpg
+images/eddiebo-harrahs06a-1-739288.jpg
+images/eddiebo1_1-1-711485.jpg
+images/eddiebo1_1-1-749428.jpg
+images/eddiebo_soulsides.jpg
+images/eddieboredmorgan.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 01.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 02.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 03.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 04.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 05.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 06.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 07.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 08.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 09.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 10.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 11.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 12.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 13.jpg
+images/flickr_jazzascona/Eddie Bo Band - Eddie Bo 14.jpg
+images/flickr_jazzascona/Eddie Bo dancing.jpg
+images/flickr_jazzascona/eddie and lillian boutte.jpg
+images/flyers/01.jpg
+images/flyers/03.jpg
+images/flyers/04.jpg
+images/flyers/EddieBo_R_web.jpg
+images/flyers/EddieBo_eFlyer.jpg
+images/flyers/PoydrasHouse.pdf
+images/flyers/PoydrasHouse2 - Copy.png
+images/flyers/flyer_01.jpg
+images/flyers/flyer_02.jpg
+images/flyers/flyer_03.jpg
+images/flyers/flyer_04.jpg
+images/flyers/flyer_05.jpg
+images/flyers/flyer_06.png
+images/flyers/img91809.jpg
+images/flyers/l_2b5e76495b646d705b960663b6b72006.jpg
+images/flyers/l_2b5e76495b646d705b960663b6b720906.jpg
+images/header_old.png
+images/home_text.png
+images/home_text_02.png
+images/hometext.png
+images/img.png
+images/jazzfest 2008_Patrick_ONeill_01.jpg
+images/jazzfest 2008_Patrick_ONeill_02.jpg
+images/jazzfest 2008_Patrick_ONeill_03.jpg
+images/maskBG.png
+images/menu_bg.gif
+images/mrpitiful_01.gif
+images/mrpitiful_02.gif
+images/mrpitiful_03.gif
+images/new/01.jpg
+images/new/02.jpg
+images/new/05.jpg
+images/new/06.jpg
+images/new/07.jpg
+images/new/08.jpg
+images/new/443642.jpg
+images/new/47088685.jpg
+images/new/Eddie's Corner0001.jpg
+images/new/For Eddie's Corner0001.jpg
+images/new/Little_Pedros_Los_Angeles_2005-10-23_01.gif
+images/new/offBeat-cover-eddie-bo.jpg
+images/og_eddie_bo.jpg
+images/patpower_01.gif
+images/patpower_02_johnny_bassett.gif
+images/photos/6a00d8341c892053ef00e54f4076358833-800wi.jpg
+images/photos/May 2 Jazz Fest Friday at the Nursing Homes 001.jpg
+images/photos/May 2 Jazz Fest Friday at the Nursing Homes 002.jpg
+images/photos/May 2 Jazz Fest Friday at the Nursing Homes 003.jpg
+images/photos/May 2 Jazz Fest Friday at the Nursing Homes 004.jpg
+images/photos/May 2 Jazz Fest Friday at the Nursing Homes 005.jpg
+images/photos/May 2 Jazz Fest Friday at the Nursing Homes 006.jpg
+images/photos/May 2 Jazz Fest Friday at the Nursing Homes 007.jpg
+images/photos/May 2 Jazz Fest Friday at the Nursing Homes 008.jpg
+images/photos/May 2 Jazz Fest Friday at the Nursing Homes 009.jpg
+images/photos/May 2 Jazz Fest Friday at the Nursing Homes 010.jpg
+images/photos/May 2 Jazz Fest Friday at the Nursing Homes 011.jpg
+images/photos/P4300209-m.jpg
+images/photos/american_routes_balcony.jpg
+images/photos/australia/australia_01.jpg
+images/photos/australia/australia_02.jpg
+images/photos/australia/australia_03.jpg
+images/photos/corner_banner_lg.jpg
+images/photos/corner_photo_lg.jpg
+images/photos/eddie-usa-today.jpg
+images/photos/eddie_022600.jpg
+images/photos/eddie_030400.jpg
+images/photos/eddie_bo_and_band_at_st_margaret's_2008-05-02.jpg
+images/photos/eddie_with_ann_rabson.jpg
+images/photos/eddie_with_ann_rabson_sm.jpg
+images/photos/jazzfest_1998/jazzfest_1998_00.jpg
+images/photos/jazzfest_1998/jazzfest_1998_01.jpg
+images/photos/jazzfest_1998/jazzfest_1998_02.jpg
+images/photos/jazzfest_1998/jazzfest_1998_03.jpg
+images/photos/jazzfest_1998/jazzfest_1998_04.jpg
+images/photos/jazzfest_1999/jazzfest_1999_1.jpg
+images/photos/jazzfest_1999/jazzfest_1999_2.jpg
+images/photos/jazzfest_1999/jazzfest_1999_3.jpg
+images/photos/jazzfest_1999/jazzfest_1999_4.jpg
+images/photos/jazzfest_1999/jazzfest_1999_5.jpg
+images/photos/jazzfest_2002/P4280065.jpg
+images/photos/jazzfest_2002/P4280087.jpg
+images/photos/jazzfest_2002/P4280093.jpg
+images/photos/jazzfest_2002/P4280096.jpg
+images/photos/jazzfest_2002/P4280097.jpg
+images/photos/jazzfest_2002/P4280098.jpg
+images/photos/jazzfest_2002/P4280100.jpg
+images/photos/jazzfest_2002/P4280104.jpg
+images/photos/jazzfest_2002/P4280106.jpg
+images/photos/jazzfest_2002/P4280107.jpg
+images/photos/jazzfest_2002/P4280111.jpg
+images/photos/jazzfest_2002/jazzfest_2002_01.jpg
+images/photos/jazzfest_2002/jazzfest_2002_02.jpg
+images/photos/jazzfest_2002/jazzfest_2002_03.jpg
+images/photos/jazzfest_2002/jazzfest_2002_04.jpg
+images/photos/jazzfest_2002/jazzfest_2002_05.jpg
+images/photos/jazzfest_2002/jazzfest_2002_06.jpg
+images/photos/jazzfest_2002/jazzfest_2002_07.jpg
+images/photos/l_1c9e756f63061c544e5106f8e0db6358.jpg
+images/photos/lifetime_achievement.jpg
+images/photos/london_1998/london_1998_00.jpg
+images/photos/london_1998/london_1998_01.jpg
+images/photos/london_1998/london_1998_02.jpg
+images/photos/piano_for_sale.jpg
+images/photos/piano_night_2002/piano_night_2002_161.jpg
+images/photos/piano_night_2002/piano_night_2002_162.jpg
+images/photos/piano_night_2002/piano_night_2002_164.jpg
+images/photos/piano_night_2002/piano_night_2002_167.jpg
+images/photos/piano_night_2002/piano_night_2002_172.jpg
+images/photos/piano_night_2002/piano_night_2002_174.jpg
+images/photos/piano_night_2002/piano_night_2002_176.jpg
+images/photos/piano_night_2002/piano_night_2002_178.jpg
+images/photos/piano_night_2002/piano_night_2002_182.jpg
+images/photos/piano_night_2002/piano_night_2002_184.jpg
+images/photos/piano_night_2002/piano_night_2002_186.jpg
+images/photos/piano_night_2002/piano_night_2002_187.jpg
+images/photos/piano_night_2002/piano_night_2002_188.jpg
+images/photos/piano_night_2002/piano_night_2002_196.jpg
+images/photos/piano_night_2002/piano_night_2002_200.jpg
+images/photos/piano_night_2002/piano_night_2002_201.jpg
+images/photos/piano_night_2002/piano_night_2002_204.jpg
+images/photos/piano_night_2002/piano_night_2002_207.jpg
+images/photos/piano_night_2002/piano_night_2002_208.jpg
+images/photos/piano_night_2002/piano_night_2002_209.jpg
+images/photos/piano_night_2002/piano_night_2002_210.jpg
+images/photos/piano_night_2002/piano_night_2002_211.jpg
+images/photos/slideshow/01.jpg
+images/photos/slideshow/02.jpg
+images/photos/slideshow/04.jpg
+images/photos/slideshow/EddieBo1.jpg
+images/photos/slideshow/New folder/011.jpg
+images/photos/slideshow/New folder/06.jpg
+images/photos/slideshow/New folder/07.jpg
+images/photos/slideshow/New folder/08.jpg
+images/photos/slideshow/New folder/2427972520080951565qKKeUb_ph.jpg
+images/photos/slideshow/New folder/2485856jpDwVlmBtd_ph.jpg
+images/photos/slideshow/New folder/6a00d8341c892053ef00e54f4076358833-800wi.jpg
+images/photos/slideshow/New folder/Danaeve327_01.jpg
+images/photos/slideshow/New folder/Danaeve327_02.jpg
+images/photos/slideshow/New folder/Eddie Bo at Fais Do Do.JPG
+images/photos/slideshow/New folder/Eddie Bo at Jazzfest 2008.JPG
+images/photos/slideshow/New folder/EddieBo_R_web.jpg
+images/photos/slideshow/New folder/For Eddie's Corner0001.jpg
+images/photos/slideshow/New folder/May 2 Jazz Fest Friday at the Nursing Homes 002.jpg
+images/photos/slideshow/New folder/P4300209-m.jpg
+images/photos/slideshow/New folder/bio_01.jpg
+images/photos/slideshow/New folder/brad_edelman.jpg
+images/photos/slideshow/New folder/corner_photo_lg.jpg
+images/photos/slideshow/New folder/dave-hoekstra.jpg
+images/photos/slideshow/New folder/ebo.jpg
+images/photos/slideshow/New folder/eddie-usa-today_lg.jpg
+images/photos/slideshow/New folder/eddie_at_piano.jpg
+images/photos/slideshow/New folder/eddie_bo_and_band_at_st_margaret's_2008-05-02.jpg
+images/photos/slideshow/New folder/eddie_with_ann_rabson.jpg
+images/photos/slideshow/New folder/edjazzfest1999_4.jpg
+images/photos/slideshow/New folder/finger_to_forehead.jpg
+images/photos/slideshow/New folder/jazz fest 2007.jpg
+images/photos/slideshow/New folder/jazzfest 1998.jpg
+images/photos/slideshow/New folder/jazzfest_2007_from_npr.jpg
+images/photos/slideshow/New folder/king biscuit 2004.jpg
+images/photos/slideshow/New folder/l_351de33547785365835b9bde0e24c6e7.jpg
+images/photos/slideshow/New folder/l_cbb30acf56006bf5365a83a8a6e6cd1e.jpg
+images/photos/slideshow/New folder/large_eddie bo at mid-city lanes.jpg
+images/photos/slideshow/New folder/lifetime_achievement.jpg
+images/photos/slideshow/New folder/rnb.jpg
+images/photos/slideshow/New folder/sherry_CYB_cafe_opening night.jpg
+images/photos/slideshow/New folder/wayne.viens.eddie.and.roy.head.jpg
+images/photos/slideshow/bio_02.jpg
+images/photos/slideshow/img91809.jpg
+images/photos/slideshow/l_1c9e756f63061c544e5106f8e0db6358.jpg
+images/photos/slideshow/offBeat-cover-eddie-bo.jpg
+images/photos/slideshow/torsten/torsten_01 - Copy.jpg
+images/photos/slideshow/torsten/torsten_01.jpg
+images/photos/slideshow/torsten/torsten_02 - Copy.jpg
+images/photos/slideshow/torsten/torsten_02.jpg
+images/photos/slideshow/torsten/torsten_04 - Copy.jpg
+images/photos/slideshow/torsten/torsten_04.jpg
+images/photos/slideshow/with roy head.JPG
+images/photos/slideshow/with_art_neville.jpg
+images/photos/slideshow/with_dr_bekken.jpg
+images/photos/slideshow/with_dr_john.jpg
+images/photos/slideshow/with_ernie_k-doe.jpg
+images/photos/slideshow/with_herb_hardesty.jpg
+images/photos/slideshow/with_irma_thomas.jpg
+images/photos/slideshow/with_john_blancher.jpg
+images/photos/slideshow/with_oliver_morgan.jpg
+images/photos/slideshow/with_smokey_johnson.jpg
+images/photos/stress_free.jpg
+images/photos/switzerland_1998/switzerland_1998_03.jpg
+images/photos/switzerland_1998/switzerland_1998_04.jpg
+images/snooks funeral pin.jpg
+images/snooks-eddiebo1-1-721783.jpg
+images/sumori_stomp_2008_01.jpg
+images/thumbs/left.gif
+images/thumbs/right.gif
+images/tshirt.png
+images/tshirt_lg.png
+images/x.gif
