@@ -28,6 +28,14 @@ images/*
 !images/bg.jpg
 !images/drop_shadow.gif
 !images/menu_hover_bg.gif
+# Allowed: banner photo (Chris Ryan, used with permission), home page photo
+# (provided by Veronica Randolph) and the icons / sharing image made from it
+!images/header.png
+!images/og_eddie_bo.jpg
+!images/icons/
+!images/photos/
+images/photos/*
+!images/photos/eddie_at_chelseas.jpg
 eddie bo unknown.jpg
 # Raw source material behind the build scripts (Soul Generation archive text,
 # Tom Lawrie's full notes, raw transcripts with song lyrics)
