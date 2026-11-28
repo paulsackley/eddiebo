@@ -1,0 +1,40 @@
+# Files Git should leave out of the repository.
+
+# Private working notes (email drafts, transcript proofreading copies)
+_notes/
+
+# Editor / assistant settings for this computer
+.claude/
+
+# Files macOS and Windows create on their own
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.tmp.*
+
+# ---- Third-party copyrighted material: kept in the local folder (and on the
+# ---- live site where used), but never in the public repository.
+# Recordings (radio broadcasts, live sets, commercial records)
+audio/
+# Press clippings, newsletters, letters and flyers
+docs/
+newyorktimes_1993-04-08.htm
+timespicayune_2006-04-29.html
+# Photographs, album covers and record-label scans (photographers' and labels' copyright)
+images/*
+!images/arrow.gif
+!images/bg.jpg
+!images/drop_shadow.gif
+!images/menu_hover_bg.gif
+eddie bo unknown.jpg
+# Raw source material behind the build scripts (Soul Generation archive text,
+# Tom Lawrie's full notes, raw transcripts with song lyrics)
+_tools/disc/
+_tools/sg.json
+_tools/trims.py
+_tools/transcripts/
+# WFMU interview transcripts: on the website, but held out of the public
+# repository until WFMU gives permission
+transcript_wfmu_part*.html
