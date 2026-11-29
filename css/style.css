@@ -1,4 +1,4 @@
-body { text-align: center; background: #F4FDE5 url('../images/bg.jpg') top center no-repeat fixed; margin: 10px 0; }
+body { text-align: center; background: #F4FDE5; margin: 10px 0; }
 A:link, A:visited, A:active { COLOR: #01703A; text-decoration: none; }
 A:hover { COLOR: #01703A; text-decoration: underline; }
 img { max-width: 100%; height: auto; }

@@ -60,7 +60,7 @@ Opening the HTML files directly (double-clicking them) works too, but some brows
 ## Making changes
 
 - **Edit the HTML files directly.** Each page is self-contained; the banner, menu and footer are repeated on every page, so a change to those needs making on each page.
-- **When you change `css/style.css`, bump its version number on every page.** Each page links to `css/style.css?v=19`. Change the number (to `v=20`, etc.) everywhere so phones and browsers fetch the new file instead of a stale saved copy. A find-and-replace across all `.html` files does it.
+- **When you change `css/style.css`, bump its version number on every page.** Each page links to `css/style.css?v=21`. Change the number (to `v=22`, etc.) everywhere so phones and browsers fetch the new file instead of a stale saved copy. A find-and-replace across all `.html` files does it.
 - **The Discography page is generated.** Don't hand-edit the album or singles lists in `discography.html` — they'd be overwritten. Change the data in `_tools/build_disc.py` instead and rebuild (instructions at the top of that file).
 - **Keep it accessible.** Every image needs a meaningful `alt` description (or `alt=""` if it's purely decorative), headings should go in order (one `h1` per page), and text colours should keep at least 4.5:1 contrast. The site's text orange is `#C24E00` and the link/bar green is `#01703A`.
 - **Links open in the same tab** (no `target="_blank"`).
