@@ -1,7 +1,7 @@
 ////NO need to edit /////////////
 
 /***********************************************
-* Swiss Army Image slide show script  - © John Davenport Scheuer: http://home.comcast.net/~jscheuer1/
+* Swiss Army Image slide show script  - (c) John Davenport Scheuer: http://home.comcast.net/~jscheuer1/
 * This notice MUST stay intact for legal use
 * Visit Dynamic Drive at http://www.dynamicdrive.com/ for full original source code
 ***********************************************/
@@ -116,7 +116,7 @@ setInterval("iss["+this.issid+"].rotateimg()", this.delay)
 
 inter_slide.prototype.cntrl=function(){
 this.cpad=this.imgs.length.toString().length;
-document.write('<div align="center">Viewing Image: <b><span id="thecnt'+this.issid+'"><\/span><\/b> of<span style="font-size:1ex;">&nbsp;</span>&nbsp;<b>'+this.imgs.length+'<\/b><\/div>');
+document.write('<div align="center">Viewing Image: <b><span id="thecnt'+this.issid+'"><\/span><\/b> of<span style="font-size:1ex;">&nbsp;</span>&nbsp;<b>'+this.imgs.length+'<\/b><\/div>');
 }
 
 inter_slide.prototype.controls=function(){
